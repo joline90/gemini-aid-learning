@@ -1,0 +1,223 @@
+[
+  {
+    "chapter": 1,
+    "chapter_title": "Linear regression",
+    "question": "What does the LMS update rule magnitude depend on?",
+    "options": [
+      "It is a fixed constant regardless of the error.",
+      "It is inversely proportional to the error term.",
+      "It is proportional to the error term (y(i) - h(x(i))).",
+      "It solely depends on the learning rate \\alpha."
+    ],
+    "correct_index": 2,
+    "explanation": "The magnitude of the update in the LMS rule is proportional to the error term, so a larger change is made if the prediction has a large error, and a small change if the prediction is nearly correct."
+  },
+  {
+    "chapter": 2,
+    "chapter_title": "Classification and logistic regression",
+    "question": "What function is used in logistic regression to ensure the output is bounded between 0 and 1?",
+    "options": [
+      "The threshold function",
+      "The ReLU function",
+      "The softmax function",
+      "The logistic (sigmoid) function"
+    ],
+    "correct_index": 3,
+    "explanation": "The logistic function (or sigmoid function), given by g(z) = 1 / (1 + e^{-z}), is used to map outputs to a range between 0 and 1."
+  },
+  {
+    "chapter": 3,
+    "chapter_title": "Generalized linear models",
+    "question": "In the formulation of GLMs, which of the following distributions is used to model binary classification?",
+    "options": [
+      "Gaussian distribution",
+      "Bernoulli distribution",
+      "Poisson distribution",
+      "Multinomial distribution"
+    ],
+    "correct_index": 1,
+    "explanation": "The Bernoulli family of distributions is used to model the conditional distribution of y given x for binary classification within Generalized Linear Models."
+  },
+  {
+    "chapter": 4,
+    "chapter_title": "Generative learning algorithms",
+    "question": "What is a key difference between generative and discriminative learning algorithms?",
+    "options": [
+      "Generative algorithms model p(x|y) and p(y), while discriminative algorithms model p(y|x) directly.",
+      "Discriminative algorithms model p(x|y) and p(y), while generative algorithms model p(y|x) directly.",
+      "Generative algorithms can only solve regression problems.",
+      "Discriminative algorithms are solely based on Gaussian distributions."
+    ],
+    "correct_index": 0,
+    "explanation": "Generative learning algorithms model the distributions of features for each class (p(x|y)) and the class priors (p(y)), whereas discriminative algorithms try to learn p(y|x) directly."
+  },
+  {
+    "chapter": 5,
+    "chapter_title": "Kernel methods",
+    "question": "What is the primary advantage of using the \"kernel trick\" in learning algorithms like LMS with features?",
+    "options": [
+      "It eliminates the need to specify any learning rate.",
+      "It directly computes the explicitly high-dimensional feature map faster.",
+      "It allows computing inner products of high-dimensional features implicitly, avoiding the computational cost of representing them explicitly.",
+      "It automatically normalizes the input data to have zero mean and unit variance."
+    ],
+    "correct_index": 2,
+    "explanation": "The kernel trick computes the inner product K(x, z) = <\\phi(x), \\phi(z)> efficiently without ever needing to explicitly compute or store the potentially very high-dimensional feature vectors."
+  },
+  {
+    "chapter": 6,
+    "chapter_title": "Support vector machines",
+    "question": "Why is the geometric margin invariant to rescaling the parameters w and b?",
+    "options": [
+      "Because it is defined as the absolute value of the functional margin.",
+      "Because the geometric margin explicitly divides the functional margin by the norm of w, canceling out any scaling factor.",
+      "Because w and b are constrained to always have a norm of 1.",
+      "Because the geometric margin only measures the angle of the decision boundary."
+    ],
+    "correct_index": 1,
+    "explanation": "The geometric margin is defined by normalizing the parameters by the norm of w, making it invariant to scaling w and b by the same factor."
+  },
+  {
+    "chapter": 7,
+    "chapter_title": "Deep learning",
+    "question": "In the context of neural networks, what does the ReLU activation function do?",
+    "options": [
+      "It maps the input linearly using weights and biases.",
+      "It returns the maximum of the input and zero.",
+      "It applies a threshold to output strictly 1 or -1.",
+      "It converts logits into a probability distribution."
+    ],
+    "correct_index": 1,
+    "explanation": "The Rectified Linear Unit (ReLU) is defined as max(t, 0), returning the input if it's positive and zero otherwise."
+  },
+  {
+    "chapter": 8,
+    "chapter_title": "Generalization",
+    "question": "In the bias-variance tradeoff, what is the typical cause of a model having a large variance?",
+    "options": [
+      "The model is too simple and lacks the capacity to represent the true function.",
+      "The dataset has no observational noise.",
+      "The model has too many parameters and overfits to spurious patterns in the training data.",
+      "The model uses a linear mapping rather than a polynomial one."
+    ],
+    "correct_index": 2,
+    "explanation": "A model with large variance is usually too \"complex\" and has very many parameters, leading it to overfit by capturing noise and spurious patterns in the specific finite training set rather than the wider underlying trend."
+  },
+  {
+    "chapter": 9,
+    "chapter_title": "Regularization and model selection",
+    "question": "How does L2 regularization (weight decay) affect the model parameters during gradient descent?",
+    "options": [
+      "It forces most of the parameters to become exactly zero.",
+      "It scales the parameters to have a unit norm.",
+      "It shrinks the parameters by a scalar factor before applying the standard gradient update.",
+      "It randomly sets a fraction of the parameters to zero during each step."
+    ],
+    "correct_index": 2,
+    "explanation": "L2 regularization introduces a penalty proportional to the square of the parameters' L2 norm, which results in shrinking or decaying the parameters by a factor like (1 - \\eta\\lambda) at each gradient descent step."
+  },
+  {
+    "chapter": 10,
+    "chapter_title": "Clustering and the k-means algorithm",
+    "question": "Is the k-means algorithm guaranteed to find the global minimum of its distortion function?",
+    "options": [
+      "Yes, because the distortion function is strictly convex.",
+      "No, because the distortion function is non-convex and the algorithm can get stuck in local optima.",
+      "Yes, provided the initial cluster centroids are chosen uniformly at random.",
+      "No, because it does not monotonically decrease the distortion function."
+    ],
+    "correct_index": 1,
+    "explanation": "The distortion function in k-means is non-convex, and while the algorithm monotonically decreases the distortion and converges, it is susceptible to getting stuck in local optima."
+  },
+  {
+    "chapter": 11,
+    "chapter_title": "EM algorithms",
+    "question": "In the Expectation-Maximization (EM) algorithm for a mixture of Gaussians, what happens during the E-step?",
+    "options": [
+      "The parameters of the Gaussians (means and covariances) are directly updated to maximize the likelihood.",
+      "The algorithm guesses the values of the latent random variables by computing their posterior probabilities.",
+      "The number of clusters k is updated based on the variance of the data.",
+      "The unobserved data points are discarded to simplify the likelihood maximization."
+    ],
+    "correct_index": 1,
+    "explanation": "During the E-step, the algorithm computes \"soft\" guesses for the hidden variables, which indicate which Gaussian generated each datapoint, by evaluating their posterior probability given the current parameters."
+  },
+  {
+    "chapter": 12,
+    "chapter_title": "Principal components analysis",
+    "question": "Before running PCA to find the major axis of variation, what preprocessing step is typically performed?",
+    "options": [
+      "Normalizing each feature to have a mean of 0 and a variance of 1.",
+      "Applying a logistic function to bound all features between 0 and 1.",
+      "Computing the soft assignments using the EM algorithm.",
+      "Discarding the features that have a high variance."
+    ],
+    "correct_index": 0,
+    "explanation": "Prior to running PCA, data is typically preprocessed by normalizing each feature to have a zero mean and unit variance so that different attributes are on a comparable scale."
+  },
+  {
+    "chapter": 13,
+    "chapter_title": "Independent components analysis",
+    "question": "Why is Independent Component Analysis (ICA) unable to recover the original sources if the sources follow a Gaussian distribution?",
+    "options": [
+      "Because Gaussian distributions have zero mean, which makes the mixing matrix singular.",
+      "Because the multivariate standard normal distribution is rotationally symmetric, making the mixing matrix indistinguishable from any rotated version.",
+      "Because ICA requires the sources to have a variance greater than 1.",
+      "Because the sigmoid function used in ICA cannot compute probabilities for Gaussian data."
+    ],
+    "correct_index": 1,
+    "explanation": "For Gaussian data, the density is rotationally symmetric. A mixing matrix and a rotated mixing matrix would produce identically distributed Gaussian data, meaning there is an inherent rotational ambiguity."
+  },
+  {
+    "chapter": 14,
+    "chapter_title": "Self-supervised learning and foundation models",
+    "question": "In contrastive learning, what is the purpose of the loss function regarding positive and negative pairs?",
+    "options": [
+      "To push the representations of positive pairs far apart while pulling negative pairs closer.",
+      "To ensure both positive and negative pairs map to a single identical representation.",
+      "To map positive pairs (augmentations of the same image) to similar representations while pushing negative pairs apart.",
+      "To predict the exact downstream label of the randomly augmented image."
+    ],
+    "correct_index": 2,
+    "explanation": "Contrastive learning works by minimizing a loss function that encourages representations of a positive pair (augmentations of the same image) to be close to each other, while pushing the representations of negative/random pairs far away from each other."
+  },
+  {
+    "chapter": 15,
+    "chapter_title": "Reinforcement learning",
+    "question": "What does Bellman's equation for the optimal value function calculate?",
+    "options": [
+      "The value of a state solely as the immediate reward received at that state.",
+      "The value of a state as the immediate reward plus the maximum expected discounted future rewards over all actions.",
+      "The average values of all possible subsequent states, ignoring the immediate reward.",
+      "The lowest possible cost to reach a terminal state."
+    ],
+    "correct_index": 1,
+    "explanation": "Bellman's equation for the optimal value function defines the value as the immediate reward plus the maximum expected discounted future rewards achievable from the next state."
+  },
+  {
+    "chapter": 16,
+    "chapter_title": "LQR, DDP and LQG",
+    "question": "In the Linear Quadratic Regulation (LQR) model, what form does the optimal policy take?",
+    "options": [
+      "It is a quadratic function of the state.",
+      "It is a constant independent of the state.",
+      "It is a linear function of the state.",
+      "It is an exponential function of the state."
+    ],
+    "correct_index": 2,
+    "explanation": "For the LQR model, solving Bellman's equation backward in time yields an optimal action that is a linear function of the state, given by a^*_t = L_t * s_t."
+  },
+  {
+    "chapter": 17,
+    "chapter_title": "Policy Gradient (REINFORCE)",
+    "question": "What is the main purpose of introducing a baseline function in the policy gradient algorithm?",
+    "options": [
+      "To increase the total expected reward of the policy.",
+      "To ensure the gradient of the log-probability is strictly positive.",
+      "To reduce the variance of the policy gradient estimator without changing its expected value.",
+      "To force the value function to be perfectly precise."
+    ],
+    "correct_index": 2,
+    "explanation": "The baseline is subtracted from the future payoff to reduce the variance of the gradient estimator, which stabilizes and speeds up training without altering the true expectation of the gradient."
+  }
+]
